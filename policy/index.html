@@ -41,6 +41,19 @@
       font-size: 14px;
       margin-bottom: 24px;
     }
+    h3 {
+      font-size: 17px;
+      margin-top: 24px;
+      margin-bottom: 8px;
+    }
+    a {
+      color: #1558b0;
+      overflow-wrap: anywhere;
+    }
+    a:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 3px;
+    }
     footer {
       margin-top: 48px;
       font-size: 14px;
@@ -49,124 +62,277 @@
   </style>
 </head>
 <body>
-  <div class="container">
+  <main class="container">
     <h1>Privacy Policy</h1>
-    <div class="meta">Last updated: December 29, 2025</div>
 
-    <p>
-      This Privacy Policy explains how vocby (“the App”, “we”, “us”, or “our”) collects,
-      uses, and protects your personal data when you use our mobile application.
-    </p>
+    <div class="meta">Last updated: November 22, 2026</div>
 
-    <h2>1. Information We Collect</h2>
-    <p>We may collect the following categories of information:</p>
+    <p>This Privacy Policy explains how Vocby (“we,” “us,” or “our”) processes personal information when you use the Vocby iOS application (“the App”).</p>
+
+    <p>Vocby is developed and operated by OLEG DIAKOV, an independent developer and the controller responsible for processing personal information described in this Privacy Policy.</p>
+
+    <p>For privacy questions or requests, contact <a href="mailto:vocby.app@gmail.com">vocby.app@gmail.com</a>.</p>
+
+    <h2>1. INFORMATION WE PROCESS</h2>
+
+    <p>Depending on the features you use, we process the following categories of information:</p>
+
+    <h3>Account information</h3>
+    <p>Your email address, name where provided, account identifier, and information needed to authenticate and manage your account. If you sign in with Apple or Google, we receive the information made available by that provider according to your settings and authorization.</p>
+
+    <h3>Learning profiles and preferences</h3>
+    <p>Your learning and translation languages, learning level, selected vocabulary lists, and study preferences.</p>
+
+    <h3>Learning activity</h3>
+    <p>Words studied, learning stages, exercise results, accuracy, response times, review schedules, session timestamps, completed learning days, and statistics.</p>
+
+    <h3>Stories and related activity</h3>
+    <p>Story generation preferences, generated stories, translations, explanations, questions, selected answers, scores, and completion status.</p>
+
+    <h3>Notification information</h3>
+    <p>Push notification tokens, notification permission status, reminder preferences, quiet hours, daily notification limits, and time zone.</p>
+
+    <h3>Feature access information</h3>
+    <p>Your access level, feature allowances, usage limits, and applicable access expiration dates.</p>
+
+    <h3>Technical and diagnostic information</h3>
+    <p>Information associated with operating and securing our services, such as IP addresses, request identifiers, timestamps, errors, and service performance information.</p>
+
+    <h3>Support communications</h3>
+    <p>Information you choose to provide when contacting us, including your email address and the contents of your message.</p>
+
+    <p>Some information is stored only on your device, as explained below.</p>
+
+    <h2>2. HOW WE USE INFORMATION</h2>
+
+    <p>We use information to:</p>
+
     <ul>
-      <li>Account information, such as email address or authentication identifiers;</li>
-      <li>User-generated content, such as vocabulary entries, lists, and notes created within the App;</li>
-      <li>Technical information, including device type, operating system, app version, and language settings;</li>
-      <li>Usage data related to interactions with App features;</li>
-      <li>Push notification tokens required to deliver notifications.</li>
+      <li>create, authenticate, and manage your account;</li>
+      <li>provide vocabulary learning, practice, review, stories, and audio;</li>
+      <li>save and synchronize supported learning data;</li>
+      <li>personalize content and review schedules;</li>
+      <li>calculate learning progress, statistics, and daily activity;</li>
+      <li>manage feature access and usage limits;</li>
+      <li>deliver reminders according to your settings;</li>
+      <li>diagnose technical problems and maintain the service;</li>
+      <li>protect accounts and prevent misuse;</li>
+      <li>respond to support and privacy requests;</li>
+      <li>comply with applicable legal obligations.</li>
     </ul>
 
-    <h2>2. How We Use Your Information</h2>
-    <p>We use your information to:</p>
+    <p>Your time zone helps us schedule reminders and determine calendar days for learning activity and daily limits.</p>
+
+    <p>Information needed for account creation and core service operations is necessary to provide those features. Optional permissions and features are described in the relevant sections below.</p>
+
+    <h2>3. LOCAL STORAGE AND OFFLINE LEARNING</h2>
+
+    <p>Vocby stores learning content, progress, preferences, and cached access information on your device to support faster loading and offline use.</p>
+
+    <p>For supported learning activities, results recorded offline are queued locally and synchronized with our servers when connectivity is available and the App can perform synchronization.</p>
+
+    <p>Information that has not synchronized may be lost if you remove the App or its local data. Signing out does not automatically erase all locally stored information.</p>
+
+    <h3>Custom vocabulary lists</h3>
+
+    <p>Custom list names, words, and translations are stored locally on your device. Vocby does not upload this content to its backend or include it in personalized story generation.</p>
+
+    <p>Detailed custom-list learning progress is also stored locally. Records associated with session starts and completions may be synchronized for account-level feature access and usage accounting.</p>
+
+    <p>Deleting or resetting a custom list does not necessarily erase historical session totals used for learning statistics.</p>
+
+    <h3>External vocabulary-generation tools</h3>
+
+    <p>Vocby may let you copy a prompt for use with an external AI service. Copying a prompt does not automatically send it to that service.</p>
+
+    <p>If you submit the prompt or other information to an external service yourself, that service processes the information under its own terms and privacy policy.</p>
+
+    <h2>4. AI-GENERATED CONTENT AND AUDIO</h2>
+
+    <p>Vocby uses Google’s Gemini API to generate personalized stories, translations, vocabulary explanations, questions, and synthesized audio.</p>
+
+    <p>For story generation, we send selected learning context, such as:</p>
+
     <ul>
-      <li>provide, operate, and maintain the App;</li>
-      <li>authenticate users and manage user accounts;</li>
-      <li>store and synchronize user data across devices;</li>
-      <li>deliver push notifications related to App functionality;</li>
-      <li>improve performance, stability, and user experience;</li>
-      <li>ensure security and prevent misuse or unauthorized access.</li>
+      <li>your learning and translation languages;</li>
+      <li>your estimated learning level;</li>
+      <li>your selected genre and difficulty;</li>
+      <li>a selection of vocabulary words and translations.</li>
     </ul>
 
-    <h2>3. Legal Basis for Processing (GDPR)</h2>
-    <p>
-      If you are located in the European Union, we process personal data based on one or more of the following legal bases:
-    </p>
+    <p>Follow-up requests may include generated story text to produce translations, explanations, questions, or audio.</p>
+
+    <p>These generation requests do not include your name, email address, account password, or microphone recordings.</p>
+
+    <p>Generated content and related learning progress are stored in our backend and may be cached on your device.</p>
+
+    <p>We access the Gemini API through a Google Cloud project with active billing. Under Google’s terms for Paid Services, Google does not use the prompts and responses submitted through this API to improve its products. Google processes this content under its applicable data processing terms and may temporarily log prompts and responses to detect and prevent abuse.</p>
+
+    <p>Google’s applicable terms are available at:<br />
+      <a href="https://ai.google.dev/gemini-api/terms">https://ai.google.dev/gemini-api/terms</a></p>
+
+    <p>Personalization is used to adapt educational content and practice. It is not intended to make decisions producing legal or similarly significant effects on you.</p>
+
+    <h2>5. MICROPHONE AND SPEECH RECOGNITION</h2>
+
+    <p>Pronunciation exercises use your microphone and Apple’s speech recognition services after you grant the relevant permissions.</p>
+
+    <p>Vocby requests on-device recognition when supported by your device and the selected language. Otherwise, speech may be processed by Apple’s servers according to Apple’s applicable terms and privacy information.</p>
+
+    <p>Recognized text is used to evaluate your exercise response. Vocby does not upload your microphone recordings to Supabase or Gemini as part of this feature. Recognized text and recognition diagnostics may appear in local device logs.</p>
+
+    <p>You can change microphone and speech recognition permissions in iOS Settings. Disabling these permissions affects exercises that require spoken responses.</p>
+
+    <p>Apple’s privacy information is available at:<br />
+      <a href="https://www.apple.com/privacy/">https://www.apple.com/privacy/</a></p>
+
+    <h2>6. NOTIFICATIONS</h2>
+
+    <p>With your permission, Vocby uses Apple Push Notification service (APNs) to deliver notifications.</p>
+
+    <p>We store the notification token and settings needed to send reminders, including your time zone, quiet hours, and daily notification limit.</p>
+
+    <p>Notification delivery involves Apple processing notification content and delivery information. Depending on your iOS settings, notification content may be visible on your lock screen.</p>
+
+    <p>You can adjust reminder preferences in Vocby and disable notifications in iOS Settings.</p>
+
+    <h2>7. SERVICE PROVIDERS AND DISCLOSURES</h2>
+
+    <p>We use the following services to operate the App:</p>
+
     <ul>
-      <li>your consent;</li>
-      <li>the performance of a contract (providing the App and its features);</li>
-      <li>our legitimate interests, such as improving and securing the App.</li>
+      <li>Supabase for authentication, databases, backend functions, and cloud storage;</li>
+      <li>Google Gemini API for the AI features described in this policy;</li>
+      <li>Apple for push notifications, speech recognition, and system services;</li>
+      <li>Apple or Google for authentication when you choose their sign-in services.</li>
     </ul>
 
-    <h2>4. Third-Party Services</h2>
-    <p>We use trusted third-party services to operate the App, including:</p>
+    <p>Providers receive information relevant to the services they perform. Their processing is governed by applicable agreements and, where they act independently, their own privacy terms.</p>
+
+    <p>Further information is available at:</p>
+
+    <p>Supabase:<br />
+      <a href="https://supabase.com/privacy">https://supabase.com/privacy</a></p>
+
+    <p>Google:<br />
+      <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+
+    <p>Apple:<br />
+      <a href="https://www.apple.com/privacy/">https://www.apple.com/privacy/</a></p>
+
+    <p>We may also disclose information when required by law or when necessary to investigate misuse, protect users and the service, or establish, exercise, or defend legal claims.</p>
+
+    <h2>8. ADVERTISING AND TRACKING</h2>
+
+    <p>The current Vocby iOS application does not include third-party advertising networks or request permission to track your activity across other companies’ apps and websites for advertising.</p>
+
+    <p>We do not sell your personal information.</p>
+
+    <h2>9. LEGAL BASES FOR PROCESSING</h2>
+
+    <p>Where the General Data Protection Regulation (GDPR) or similar laws apply, we rely on the following legal bases:</p>
+
+    <h3>Performance of a contract</h3>
+    <p>To provide your account and the learning features you request, including supported synchronization and personalized content.</p>
+
+    <h3>Legitimate interests</h3>
+    <p>To maintain and secure the service, diagnose failures, prevent misuse, and respond to communications, subject to your rights and interests.</p>
+
+    <h3>Consent</h3>
+    <p>Where required for a particular processing activity.</p>
+
+    <h3>Legal obligations</h3>
+    <p>Where processing is necessary to comply with applicable law.</p>
+
+    <p>Where processing relies on consent, you may withdraw it without affecting the lawfulness of processing carried out before withdrawal.</p>
+
+    <p>Device permissions can be managed separately in iOS Settings.</p>
+
+    <h2>10. INTERNATIONAL PROCESSING</h2>
+
+    <p>Our service providers may process personal information outside your country, including in countries whose data protection laws differ from those in your jurisdiction.</p>
+
+    <p>Where applicable law requires safeguards for international transfers, those transfers must be covered by an appropriate legal mechanism, such as an adequacy decision or standard contractual clauses.</p>
+
+    <p>You can contact us for information about the processing locations and transfer safeguards applicable to your personal information.</p>
+
+    <h2>11. DATA RETENTION</h2>
+
+    <p>We retain personal information for as long as reasonably necessary for the purposes described in this policy.</p>
+
+    <p>Account information, supported learning progress, preferences, and saved story data are generally retained while your account remains active, unless you delete the information or request account deletion.</p>
+
+    <p>Technical and diagnostic records are retained according to their operational and security purpose. Retention depends on the type of record, the need to investigate errors or misuse, and the settings of the relevant service provider.</p>
+
+    <p>Local information remains on your device until it is deleted through an available App function, removed with the App’s local storage, or replaced or cleared as part of cache management. Signing out does not automatically remove it.</p>
+
+    <p>Limited information may be retained longer where necessary to comply with legal obligations, resolve disputes, prevent fraud, or establish or defend legal claims.</p>
+
+    <p>Deleted information may remain in backups until those backups are rotated or expire according to the applicable backup schedule.</p>
+
+    <h2>12. ACCOUNT DELETION AND LOCAL DATA</h2>
+
+    <p>You can request account deletion within the App through Profile → Account. You can also contact <a href="mailto:vocby.app@gmail.com">vocby.app@gmail.com</a> for assistance.</p>
+
+    <p>Account deletion is intended to remove your account and associated personal information from our active server systems, subject to the retention exceptions described above.</p>
+
+    <p>Local copies require separate consideration. The App clears the deleted account’s main offline study store, but custom lists and other cached files may remain on the device.</p>
+
+    <p>To remove remaining app-local information from a device, delete the App using the iOS Delete App option rather than Offload App. Signing out alone does not erase all local data.</p>
+
+    <p>Deleting data on one device does not automatically erase local copies on other devices. Any separately created copies outside the App remain under the control of the person or service holding them.</p>
+
+    <h2>13. YOUR RIGHTS</h2>
+
+    <p>Depending on your location and applicable law, you may have the right to:</p>
+
     <ul>
-      <li>Supabase, for backend services, authentication, and data storage;</li>
-      <li>Expo and Apple Push Notification service (APNs), to deliver push notifications;</li>
-      <li>Google AdMob, which may be used in the future to display advertisements.</li>
+      <li>obtain information about how your personal information is processed;</li>
+      <li>access your personal information;</li>
+      <li>correct inaccurate or incomplete information;</li>
+      <li>request deletion;</li>
+      <li>restrict certain processing;</li>
+      <li>object to processing based on legitimate interests;</li>
+      <li>receive a portable copy of eligible information;</li>
+      <li>withdraw consent where processing relies on consent;</li>
+      <li>lodge a complaint with a competent data protection authority.</li>
     </ul>
-    <p>
-      These third-party services may process certain technical data or device identifiers solely for the purposes
-      of providing their respective services and in accordance with their own privacy policies and applicable
-      data protection laws.
-    </p>
 
-    <h2>5. Advertising and Consent</h2>
-    <p>
-      The App may display advertisements provided by third-party ad networks such as Google AdMob.
-    </p>
-    <p>
-      If you are located in the European Union, we will request your consent for personalized advertising in
-      accordance with the General Data Protection Regulation (GDPR) using an approved consent mechanism.
-      You may choose to receive non-personalized ads or withdraw your consent at any time via the App’s settings.
-    </p>
-    <p>
-      On iOS devices, the App may also request permission to track activity across apps and websites in
-      accordance with Apple’s App Tracking Transparency (ATT) framework. Granting or denying this permission
-      does not affect your ability to use the App.
-    </p>
+    <p>These rights may be subject to legal conditions and exceptions.</p>
 
-    <h2>6. Data Retention</h2>
-    <p>
-      We retain personal data only for as long as necessary to provide the App and fulfill the purposes
-      described in this Privacy Policy, unless a longer retention period is required by law.
-    </p>
+    <p>To exercise your rights, contact <a href="mailto:vocby.app@gmail.com">vocby.app@gmail.com</a>. We may request information reasonably necessary to verify your identity.</p>
 
-    <h2>7. Account Deletion and Data Removal</h2>
-    <p>
-      You may delete your account and associated personal data at any time directly within the App.
-      Upon deletion, your personal data will be permanently removed from our active systems, except where
-      retention is required by law or for legitimate purposes such as security, fraud prevention, or backup integrity.
-    </p>
+    <p>Where the GDPR applies, we normally respond within one month. If a permitted extension is necessary, we will inform you within that period.</p>
 
-    <h2>8. Your Rights (GDPR)</h2>
-    <p>If you are located in the European Union, you have the right to:</p>
-    <ul>
-      <li>access your personal data;</li>
-      <li>request correction or deletion of your data;</li>
-      <li>restrict or object to the processing of your data;</li>
-      <li>request data portability.</li>
-    </ul>
-    <p>
-      You may exercise these rights by contacting us at the email address provided below.
-    </p>
+    <h2>14. SECURITY</h2>
 
-    <h2>9. Children’s Privacy</h2>
-    <p>
-      The App is not intended for children under the age of 13.
-      We do not knowingly collect personal data from children under 13.
-      If we become aware that such data has been collected, we will take steps to delete it as soon as possible.
-    </p>
+    <p>We use technical and organizational measures intended to protect personal information, including authenticated access, access controls, encrypted network connections, and iOS storage protections where implemented.</p>
 
-    <h2>10. Changes to This Privacy Policy</h2>
-    <p>
-      We may update this Privacy Policy from time to time.
-      Any changes will become effective when the updated policy is published within the App
-      or otherwise made available to users.
-    </p>
+    <p>No method of transmission or storage can guarantee absolute security. Please protect your account credentials and device, and contact us if you suspect unauthorized access.</p>
 
-    <h2>11. Contact Information</h2>
-    <p>
-      If you have any questions, concerns, or requests regarding this Privacy Policy, please contact us at:
-    </p>
-    <p>
-      Email: <strong>vocby.app@gmail.com</strong>
-    </p>
+    <h2>15. AGE ELIGIBILITY</h2>
+
+    <p>Vocby is intended for users aged 18 and older.</p>
+
+    <p>We do not knowingly collect personal information from individuals under 18. If you believe someone under 18 has provided personal information through the App, contact <a href="mailto:vocby.app@gmail.com">vocby.app@gmail.com</a> so we can investigate and take appropriate action, including deleting the information where appropriate.</p>
+
+    <h2>16. CHANGES TO THIS POLICY</h2>
+
+    <p>We may update this Privacy Policy when our features, service providers, or processing practices change.</p>
+
+    <p>We will publish the revised policy with an updated date and provide additional notice where required by applicable law.</p>
+
+    <h2>17. CONTACT</h2>
+
+    <p>Data controller: OLEG DIAKOV</p>
+
+    <p>Application: Vocby for iOS</p>
+
+    <p>Email: <a href="mailto:vocby.app@gmail.com">vocby.app@gmail.com</a></p>
 
     <footer>
-      © 2026 vocby
+      © 2026 Vocby
     </footer>
-  </div>
+  </main>
 </body>
 </html>
