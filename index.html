@@ -1,74 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vocby</title>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: #ffffff;
-      color: #111;
-      line-height: 1.6;
-      margin: 0;
-      padding: 32px;
-    }
-    .container {
-      max-width: 720px;
-      margin: 0 auto;
-      text-align: center;
-    }
-    h1 {
-      font-size: 32px;
-      margin-bottom: 16px;
-    }
-    p {
-      font-size: 16px;
-      color: #555;
-      margin-bottom: 16px;
-    }
-    .links {
-      margin-top: 32px;
-    }
-    a {
-      display: inline-block;
-      margin: 8px 12px;
-      color: #1a73e8;
-      text-decoration: none;
-      font-weight: 500;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
-    footer {
-      margin-top: 48px;
-      font-size: 14px;
-      color: #666;
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121212">
+  <meta name="description" content="Practise words in different ways, revisit what you’ve learned, and explore stories with your vocabulary.">
+  <title>Vocby — Learn the words you actually need</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <link rel="canonical" href="https://vocby.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vocby">
+  <meta property="og:title" content="Vocby — Learn the words you actually need">
+  <meta property="og:description" content="Practise words in different ways, revisit what you’ve learned, and explore stories with your vocabulary.">
+  <meta property="og:url" content="https://vocby.com/">
+  <meta property="og:image" content="https://vocby.com/assets/social-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="3840">
+  <meta property="og:image:height" content="2560">
+  <meta property="og:image:alt" content="Vocby app preview: build your vocabulary with daily practice.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vocby — Learn the words you actually need">
+  <meta name="twitter:description" content="Practise words in different ways, revisit what you’ve learned, and explore stories with your vocabulary.">
+  <meta name="twitter:image" content="https://vocby.com/assets/social-preview.jpg">
+  <meta name="twitter:image:alt" content="Vocby app preview: build your vocabulary with daily practice.">
 </head>
 <body>
-  <div class="container">
-    <h1>Vocby</h1>
+  <svg class="svg-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="spark" viewBox="0 0 100 100"><path d="M50 0 60 30 85 15 70 40 100 50 70 60 85 85 60 70 50 100 40 70 15 85 30 60 0 50 30 40 15 15 40 30Z" fill="currentColor"/></symbol>
+      <symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" d="M16.7 12.8c0-2 1.6-3 1.7-3.1-.9-1.4-2.5-1.6-3-1.6-1.3-.2-2.5.8-3.2.8-.6 0-1.7-.8-2.8-.8-1.5 0-2.9.9-3.7 2.2-1.5 2.6-.4 6.5 1.1 8.6.7 1 1.5 2.1 2.6 2.1s1.5-.7 2.9-.7c1.3 0 1.7.7 2.9.7s1.9-1 2.6-2c.8-1.2 1.1-2.3 1.2-2.4-.1 0-2.3-.9-2.3-3.8ZM14.6 6.7c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.6-1.2 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3Z"/></symbol>
+      <symbol id="play" viewBox="0 0 24 24"><path d="M4 3 15 12 4 21Z" fill="currentColor"/><path d="m6 2 12 7-2 2Zm0 20 10-9 2 2Zm11-10 3-2c1-.5 1.5 0 1.5 1v2c0 1-.5 1.5-1.5 1Z" fill="currentColor"/></symbol>
+      <symbol id="sound" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M17 8c2 2 2 6 0 8m3-11c4 4 4 10 0 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+      <symbol id="leaf" viewBox="0 0 160 160"><path d="M80 137V66" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path d="M79 106C24 107 18 73 27 42c35-4 61 19 52 64Zm3-25c-8-44 13-66 53-64 5 35-11 63-53 64Z" fill="currentColor"/><path d="m43 65 29 31m43-55L88 70" stroke="var(--card-color, #FFC353)" stroke-width="3" stroke-linecap="round"/></symbol>
+      <symbol id="microphone" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6 11v1a6 6 0 0 0 12 0v-1M12 18v4m-3 0h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+      <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    </defs>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="#" aria-label="Vocby home"><img class="brand-icon" src="logo.svg" width="40" height="40" alt="">vocby</a>
+    <nav aria-label="Main navigation"><a href="#how-it-works">The little details</a><a class="nav-download" href="#download">Get Vocby</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <p class="eyebrow"><span class="mini-spark">✳</span> A LITTLE PRACTICE. A WORLD OF POSSIBILITY.</p>
+      <h1 id="hero-title">Learn the words<br><span class="serif">you actually need</span><svg class="title-spark" aria-hidden="true"><use href="#spark"/></svg></h1>
+      <p class="hero-description">Practise words in different ways, revisit what you’ve learned,<br> and explore stories with your vocabulary.</p>
+      <div class="store-links">
+        <a class="store-button" href="https://apps.apple.com/app/id6756831785"><svg aria-hidden="true"><use href="#apple"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a>
+        <a class="store-button secondary" href="https://play.google.com/store/apps/details?id=com.vocby.app"><svg aria-hidden="true"><use href="#play"/></svg><span><small>Get it on</small><strong>Google Play</strong></span></a>
+      </div>
+      <div class="hero-stage" aria-label="Illustrative previews of word practice, review, and stories">
+        <div class="orbit-label label-left">a little curiosity<svg viewBox="0 0 90 45" aria-hidden="true"><path d="M3 10q45-25 72 23m-20-5 22 7-3-20"/></svg></div>
 
-    <p>
-      Vocby is a mobile app designed to help you learn and remember vocabulary
-      through simple, focused practice.
-    </p>
-
-    <p>
-      This page provides essential information about the app, including
-      support and privacy details.
-    </p>
-
-    <div class="links">
-      <a href="/policy/" aria-label="Privacy Policy">Privacy Policy</a>
-      <a href="/support/" aria-label="Support">Support</a>
-    </div>
-
-    <footer>
-      © 2026 vocby
-    </footer>
-  </div>
+        <div class="hero-flashcard hero-exercise" aria-label="Schematic multiple-choice exercise"><div class="flashcard-top"><span>RECOGNIZE THE WORD</span><svg aria-hidden="true"><use href="#sound"/></svg></div><div class="hero-prompt" aria-hidden="true"><i></i><i></i></div><div class="hero-options" aria-hidden="true"><span><i></i></span><span class="hero-option-selected"><i></i><svg><use href="#check"/></svg></span><span><i></i></span></div><div class="flashcard-bottom"><span>Choose. Build. Listen. Speak.</span><svg aria-hidden="true"><use href="#spark"/></svg></div></div>
+        <div class="mini-list peach review-card" aria-label="Schematic word review"><span class="demo-caption">A LITTLE REVIEW</span><div class="mini-list-title">Come back to<br>your words.</div><div class="review-path" aria-hidden="true"><span><svg><use href="#check"/></svg></span><i></i><span><svg><use href="#check"/></svg></span><i></i><span class="review-next"><svg viewBox="0 0 24 24"><path d="M19 8a8 8 0 1 0 1 7M19 3v6h-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div class="list-bottom"><span>Revisit. Remember. Repeat.</span></div></div>
+        <div class="mini-story lavender"><span class="demo-caption">A STORY UNFOLDS</span><div class="quote-mark">“</div><div class="story-lines" aria-hidden="true"><i></i><i class="highlight"></i><i></i><i></i></div><div class="list-bottom"><span>Your words. New possibilities.</span><span>✦</span></div></div>
+        <div class="orbit-label label-right">a lot of possibility<svg viewBox="0 0 90 45" aria-hidden="true"><path d="M85 4Q40 0 12 32m3-19-5 22 23-4"/></svg></div>
+      </div>
+    </section>
+    <section class="intro wrap reveal" id="how-it-works"><p class="eyebrow">LESS OVERWHELM. MORE “I KNOW THIS.”</p><h2>A small habit.<br>A growing <span class="serif">vocabulary.</span></h2><p>Each word moves through stages of practice — from choosing an answer to building, listening, and speaking. One word, more ways to know it.</p></section>
+    <section class="practice-block wrap " aria-labelledby="choose-title">
+      <div class="practice-art motion-illustration" role="img" aria-label="A schematic multiple-choice exercise"><div class="practice-phone"><div class="phone-island" aria-hidden="true"></div><div class="phone-screen"><div class="phone-toolbar" aria-hidden="true"><span>Practice</span><div class="phone-steps"><i class="complete"></i><i></i><i></i><i></i></div></div><div class="exercise-tile choice-exercise" style="--exercise-color:var(--accent)">
+            <div class="exercise-name"><span>Choose</span><svg aria-hidden="true"><use href="#check"/></svg></div>
+            <div class="exercise-prompt" aria-hidden="true"><i></i><i></i></div>
+            <div class="answer-options" aria-hidden="true"><span><i></i></span><span class="selected-answer"><i></i><svg><use href="#check"/></svg></span><span><i></i></span></div>
+            <p>Recognize the right answer.</p>
+          </div></div><div class="phone-home" aria-hidden="true"></div></div></div>
+      <div class="feature-copy"><span class="section-tag ">RECOGNIZE</span><h2 id="choose-title">Start with a<br><span class="serif">familiar choice.</span></h2><p>Connect a word with its meaning by choosing the right answer. A little support while it’s still new.</p></div>
+    </section>
+    <section class="practice-block wrap text-first" aria-labelledby="build-title">
+      <div class="practice-art motion-illustration" role="img" aria-label="A schematic exercise assembling a word from letter tiles"><div class="practice-phone"><div class="phone-island" aria-hidden="true"></div><div class="phone-screen"><div class="phone-toolbar" aria-hidden="true"><span>Practice</span><div class="phone-steps"><i class="complete"></i><i class="complete"></i><i></i><i></i></div></div><div class="exercise-tile build-exercise" style="--exercise-color:var(--peach)">
+            <div class="exercise-name"><span>Build</span><span class="tile-symbol" aria-hidden="true">▦</span></div>
+            <div class="exercise-prompt" aria-hidden="true"><i></i><i></i></div>
+            <div class="letter-slots" aria-hidden="true"><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span></div>
+            <div class="letter-pool" aria-hidden="true"><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span><span class="moving-letter"><i></i></span></div>
+            <p>Recall it, letter by letter.</p>
+          </div></div><div class="phone-home" aria-hidden="true"></div></div></div>
+      <div class="feature-copy"><span class="section-tag peach-text">RECALL</span><h2 id="build-title">Piece it<br><span class="serif">together.</span></h2><p>Build the answer from letters. With fewer clues, you practise bringing the word back from memory.</p></div>
+    </section>
+    <section class="practice-block wrap " aria-labelledby="listen-title">
+      <div class="practice-art motion-illustration" role="img" aria-label="A schematic listening exercise with a sound wave and answer slots"><div class="practice-phone"><div class="phone-island" aria-hidden="true"></div><div class="phone-screen"><div class="phone-toolbar" aria-hidden="true"><span>Practice</span><div class="phone-steps"><i class="complete"></i><i class="complete"></i><i class="complete"></i><i></i></div></div><div class="exercise-tile listen-exercise" style="--exercise-color:#A0B7FF">
+            <div class="exercise-name"><span>Listen</span><svg aria-hidden="true"><use href="#sound"/></svg></div>
+            <div class="exercise-wave" aria-hidden="true"><i style="--bar-height:7px;--bar-delay:-0.0s"></i><i style="--bar-height:13px;--bar-delay:-0.11s"></i><i style="--bar-height:21px;--bar-delay:-0.22s"></i><i style="--bar-height:12px;--bar-delay:-0.33s"></i><i style="--bar-height:28px;--bar-delay:-0.44s"></i><i style="--bar-height:18px;--bar-delay:-0.55s"></i><i style="--bar-height:34px;--bar-delay:-0.66s"></i><i style="--bar-height:15px;--bar-delay:-0.77s"></i><i style="--bar-height:25px;--bar-delay:-0.88s"></i><i style="--bar-height:10px;--bar-delay:-0.99s"></i><i style="--bar-height:20px;--bar-delay:-1.1s"></i><i style="--bar-height:30px;--bar-delay:-1.21s"></i><i style="--bar-height:16px;--bar-delay:-1.32s"></i><i style="--bar-height:8px;--bar-delay:-1.43s"></i><i style="--bar-height:18px;--bar-delay:-1.54s"></i></div>
+            <div class="letter-slots listening-slots" aria-hidden="true"><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span></div>
+            <div class="letter-pool listening-pool" aria-hidden="true"><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span></div>
+            <p>Recognize it by sound.</p>
+          </div></div><div class="phone-home" aria-hidden="true"></div></div></div>
+      <div class="feature-copy"><span class="section-tag blue-text">LISTEN</span><h2 id="listen-title">Know it<br><span class="serif">by sound.</span></h2><p>Listen, then build your answer. Connect the sound of a word with the meaning you’ve learned.</p></div>
+    </section>
+    <section class="practice-block wrap text-first" aria-labelledby="speak-title">
+      <div class="practice-art motion-illustration" role="img" aria-label="A schematic speaking exercise with a microphone and voice wave"><div class="practice-phone"><div class="phone-island" aria-hidden="true"></div><div class="phone-screen"><div class="phone-toolbar" aria-hidden="true"><span>Practice</span><div class="phone-steps"><i class="complete"></i><i class="complete"></i><i class="complete"></i><i class="complete"></i></div></div><div class="exercise-tile speak-exercise" style="--exercise-color:var(--pink)">
+            <div class="exercise-name"><span>Speak</span><svg aria-hidden="true"><use href="#microphone"/></svg></div>
+            <div class="exercise-prompt" aria-hidden="true"><i></i><i></i></div>
+            <div class="speaking-indicator" aria-hidden="true"><span class="microphone-disc"><svg><use href="#microphone"/></svg></span></div>
+            <div class="speech-response" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <p>Say the word out loud.</p>
+          </div></div><div class="phone-home" aria-hidden="true"></div></div></div>
+      <div class="feature-copy"><span class="section-tag pink-text">SPEAK</span><h2 id="speak-title">Find the word.<br><span class="serif">Say it out loud.</span></h2><p>See the meaning and say the matching word. Take your practice from remembering to speaking.</p></div>
+    </section>
+    <section class="practice-block story-block wrap" aria-labelledby="stories-title">
+      <div class="feature-copy"><span class="section-tag lavender-text">WORDS IN CONTEXT</span><h2 id="stories-title">A story.<br><span class="serif">A new connection.</span></h2><p>Meet the words you’re learning in a story. Tap a word for its translation, then keep exploring.</p></div>
+      <div class="practice-art story-art motion-illustration" role="img" aria-label="A schematic story on a phone: a word is tapped and its translation appears in a popup.">
+        <div class="practice-phone story-phone"><div class="phone-island" aria-hidden="true"></div><div class="phone-screen"><div class="phone-toolbar" aria-hidden="true"><span>Daily story</span><svg><use href="#sound"/></svg></div>
+          <div class="reader-heading" aria-hidden="true"><div><i></i><i></i></div></div>
+          <div class="story-reader" aria-hidden="true"><div class="reader-row row-0"><i></i><i></i><i></i></div><div class="reader-row row-1"><i></i><i></i><i></i></div><div class="reader-row row-2"><i></i><i></i><i></i></div><div class="reader-row"><i></i><span class="reader-word"><i></i><span class="tap-ring"></span></span><i></i></div><div class="reader-row row-1"><i></i><i></i><i></i></div><div class="reader-row row-2"><i></i><i></i><i></i></div><div class="reader-row row-0"><i></i><i></i><i></i></div><div class="reader-row row-1"><i></i><i></i><i></i></div><div class="reader-row row-2"><i></i><i></i><i></i></div><div class="reader-row row-0"><i></i><i></i><i></i></div><div class="translation-popup"><span>Translation</span><div class="translation-skeleton"><i></i><i></i></div><svg><use href="#sound"/></svg></div></div>
+          <div class="reader-bottom" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div><div class="phone-home" aria-hidden="true"></div></div>
+      </div>
+    </section>
+    <section class="download-section wrap reveal" id="download"><p class="eyebrow">YOUR NEXT WORD IS JUST THE BEGINNING.</p><h2>A little today.<br><span class="serif">A world tomorrow.</span></h2><p>Take your curiosity with you.</p><div class="store-links"><a class="store-button" href="https://apps.apple.com/app/id6756831785"><svg aria-hidden="true"><use href="#apple"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a><a class="store-button secondary" href="https://play.google.com/store/apps/details?id=com.vocby.app"><svg aria-hidden="true"><use href="#play"/></svg><span><small>Get it on</small><strong>Google Play</strong></span></a></div></section>
+  </main>
+  <footer class="site-footer wrap"><div><a class="brand" href="#" aria-label="Vocby home"><img class="brand-icon" src="logo.svg" width="40" height="40" alt="">vocby</a><p>Little by little. Word by word.</p></div><div class="footer-right"><nav aria-label="Footer"><a href="/policy/">Privacy Policy</a><a href="/support/">Support</a><a href="mailto:vocby.app@gmail.com">Say hello</a></nav><span>© <span id="year">2026</span> Vocby</span></div></footer>
 </body>
 </html>
