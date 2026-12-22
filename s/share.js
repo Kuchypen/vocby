@@ -45,7 +45,7 @@ async function load() {
   if (valid) {
     get('section').hidden = false;
     if (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
-      get('#open').href = 'vocby://s?id=' + token;
+      get('#open').href = 'vocby-list://s?id=' + token;
       get('#open').hidden = false;
     }
     try {
