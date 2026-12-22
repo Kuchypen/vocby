@@ -43,7 +43,6 @@ function render(data) {
 async function load() {
   let unavailable = !valid;
   if (valid) {
-    get('section').hidden = false;
     if (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
       get('#open').href = 'vocby-list://s?id=' + token;
       get('#open').hidden = false;
@@ -51,7 +50,11 @@ async function load() {
     try {
       const response = await fetch('https://dlfyhwhwozcehoyuxvlu.supabase.co/functions/v1/get-list-preview?id=' + token,
         {cache:'no-store', credentials:'omit', signal:AbortSignal.timeout(12000)});
-      if (response.ok) return render(await response.json());
+      if (response.ok) {
+        render(await response.json());
+        get('section').hidden = false;
+        return;
+      }
       unavailable = response.status === 404 && (await response.json()).error === 'unavailable';
     } catch { /* Keep the app link available when the preview is offline. */ }
   }
@@ -60,7 +63,14 @@ async function load() {
     ? 'This link is invalid, expired or disabled. Ask the sender for a new link.'
     : 'We couldn’t load the preview. Try again in a minute.';
   get('#retry').hidden = unavailable;
-  if (unavailable) get('section').hidden = true;
+  if (unavailable) {
+    get('#open').hidden = true;
+    get('#copy').hidden = true;
+    get('#instructions').hidden = true;
+    get('#discover').hidden = false;
+    get('#learn').hidden = false;
+  }
+  get('section').hidden = false;
 }
 get('#retry').onclick = () => location.reload();
 get('#copy').onclick = async () => {
