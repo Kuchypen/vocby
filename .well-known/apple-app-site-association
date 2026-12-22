@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "details": [{
+      "appIDs": ["UWKHUCTJCR.com.vocby.app"],
+      "components": [
+        { "/": "/s/", "?": { "id": "?*" } },
+        { "/": "/s", "?": { "id": "?*" } }
+      ]
+    }]
+  }
+}
